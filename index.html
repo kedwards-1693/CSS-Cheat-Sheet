@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector Examples</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<h1>CSS Selector Examples</h1>
+<p id="intro">This cheat sheet contains the most common CSS selectors, presented in table format.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Selector Type</th>
+      <th>HTML Example</th>
+      <th>CSS Example</th>
+      <th>Result</th>
+      <th>Explanation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Type Selector</td>
+      <td><code>&lt;p&gt;This is a paragraph&lt;/p&gt;</code></td>
+      <td><code>p { color: blue; }</code></td>
+      <td><div class="example-box"><p>This is a paragraph</p></div></td>
+      <td>All <code>&lt;p&gt;</code>elements will have blue text.</td>
+    </tr>
+
+    <tr>
+      <td>Class Selector</td>
+      <td><code>&lt;p class="highlight"&gt;Highlighted text&lt;/p&gt;</code></td>
+      <td><code>.highlight { background: yellow; }</code></td>
+      <td><div class="example-box"><p class="highlight">Highlighted text</p></div></td>
+      <td>Adds a yellow background to any element with <code>class="highlight"</code> class. Note the text is blue, this is because it's part of the <code>&lt;p&gt;</code> selector type.</td>
+      </tr>
+
+    <tr>
+      <td>ID Selector</td>
+      <td><code>&lt;p id="unique-text"&gt;Unique text&lt;/p&gt;</code></td>
+      <td><code>#unique-text { font-weight: bold; }</code></td>
+      <td><div class="example-box"><p id="unique-text">Unique text</p></div></td>
+      <td>Bold text for the one element with this unique ID selector, <code>
+        "id=unique-text"</code>. Note the text is blue, this is because it's part of the <code>&lt;p&gt;</code> selector type.</td>
+    </tr>
+
+    <tr>
+      <td>Attribute Selector</td>
+      <td><code>&lt;a href="https://..." target="_blank"&gt;External&lt;/a&gt;</code></td>
+      <td><code>a[target="_blank"] { color: red; }</code></td>
+      <td><div class="example-box">
+        <a href="https://example.com" target="_blank">External Link</a>
+        <a href="/about">Internal Link</a>
+      </div></td>
+      <td>Styles only the link attribute that opens in a new tab.In this example, only the <strong>External Link</strong> opens in a new tab, <code>a[target="blank"]</code>, so it's red.</td>
+    </tr>
+
+    <tr>
+      <td>Universal Selector</td>
+      <td>Applies to everything.</td>
+      <td><code>* { font-family: Arial; }</code></td>
+      <td><div class="example-box">Applies to all elements on the page.</div></td>
+      <td>All elements are Arial font.     
+      </td>
+    </tr>
+
+    <tr>
+      <td>Pseudo-Class Selector</td>
+      <td><code>&lt;a href="#"&gt;Hover over me&lt;/a&gt;</code></td>
+      <td><code>a:hover { color: green; background-color:silver; }</code></td>
+      <td><div class="example-box"><a href="#">Hover over me</a></div></td>
+      <td>Turns links green and background silver on hover.</td>
+    </tr>
+
+    <tr>
+      <td>Multiple Classes</td>
+      <td><code>&lt;p class="highlight large-text"&gt;Big &amp; highlighted&lt;/p&gt;</code></td>
+      <td><code>.large-text { font-size: 1.5rem; }</code></td>
+      <td><div class="example-box"><p class="highlight large-text">Big & highlighted</p></div></td>
+      <td>Applies multiple styles to one element, in this case, large text and highlight background. Note the text is blue, this is because it's part of the <code>&lt;p&gt;</code> selector type.</td>
+    </tr>
+
+    <tr>
+      <td>Class vs ID Specificity</td>
+      <td><code>&lt;p class="highlight" id="special"&gt;Override&lt;/p&gt;</code></td>
+      <td><code>p { color:blue} <br>.highlight {color:yellow} <br> #special {color: blue; background-color: green}</code></td>
+      <td><div class="example-box"><p class="highlight" id="special">Override</p></div></td>
+      <td>ID style <code>id="special"</code> overrides <code>class="highlight"</code>, which overrides <code>&lt;p&gt;</code> element type.</td>
+    </tr>
+
+    <tr>
+      <td>Nested Selector</td>
+      <td><code>&lt;div class="container"&gt;&lt;p&gt;Inside Container&lt;/p&gt;&lt;/div&gt;</code></td>
+      <td><code>.container p { color: purple; }</code></td>
+      <td><div class="example-box"><div class="container"><p>Inside Container</p></div></div></td>
+      <td>Styles <code>&lt;p&gt;</code> only inside <code>.container</code>.</td>
+    </tr>
+
+    <tr>
+      <td>Multiple Selectors</td>
+      <td><code>&lt;h1&gt;Title&lt;/h1&gt;&lt;p&gt;Text&lt;/p&gt;</code></td>
+      <td><code>h1, p { margin-bottom: 10px; }</code></td>
+      <td><div class="example-box"><h1>Title</h1><p>Text</p></div></td>
+      <td>Gives both <code>&lt;h1&gt;</code> and <code>&lt;p&gt;</code> the same margin.</td>
+    </tr>
+  </tbody>
+</table>
+<Footer>CSS Selector Examples Cheat Sheet Project
+<br><b>Created by Kirsty Edwards © 2025</b></Footer>
+</body>
+</html>
