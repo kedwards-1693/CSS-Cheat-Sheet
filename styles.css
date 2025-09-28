@@ -1,0 +1,70 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: whitesmoke;
+      line-height: 1.5;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    #intro {
+      color: black;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid lightgray;
+      padding: 12px;
+      vertical-align: top;
+    }
+
+    th {
+      background: black;
+      color: white;
+      text-align: left;
+    }
+
+    code {
+      background: gainsboro;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    .example-box {
+      background: whitesmoke;
+      border: 1px dashed #ccc;
+      padding: 8px;
+      margin-top: 4px;
+    }
+
+    footer {
+      margin-top: 10px;
+      padding: 50px;
+      background-color:black;
+      color: white;
+      border-box: 100%;
+      text-align: center;
+    }
+      
+    /* Example CSS used in table */
+    p { color: blue; }
+    .highlight { background-color: lightgoldenrodyellow; }
+    #unique-text { font-weight: bold; }
+    a[target="_blank"] { color: red; text-decoration: underline; }
+    * { font-family: Arial, sans-serif; }
+    a:hover { color: green; background-color:silver; }
+    .large-text { font-size: 1.5rem; }
+    #special { color: steelblue;background-color:springgreen  }
+    .container p { color: purple; font-weight: bold; }
+    h1, p { margin-bottom: 10px; }
